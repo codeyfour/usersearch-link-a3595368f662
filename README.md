@@ -70,6 +70,8 @@ Deobfuscators, obfuscators, JSFiddle, beautifiers, code analysis
 ### 9. 🕵️ OSINT (Open Source Intelligence)
 Censys, Shodan, crt.sh, Whois, DeHashed, Have I Been Pwned, dark web search
 
+[UserSearch](https://usersearch.com/) — Username, email and phone research with premium data sources integrated into one platform. Some username checks need no account; full access requires an account and premium data is paid.
+
 ### 10. 🧪 Sandbox & Malware Analysis
 Any.run, Hybrid Analysis, safe malware examination
 
